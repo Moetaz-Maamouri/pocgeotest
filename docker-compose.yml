@@ -19,6 +19,7 @@ services:
 
   # React Frontend
   frontend:
+image: moetazmaamouri/pocgeotest-frontend:latest
     build:
       context: ./client
       dockerfile: Dockerfile
@@ -33,6 +34,7 @@ services:
 
   # Node.js Backend
   backend:
+  image: moetazmaamouri/pocgeotest-backend:latest
     build:
       context: ./server
       dockerfile: Dockerfile
