@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+dist/
+build/
+
+# Variables d'environnement (MOTS DE PASSE, CLÉS API)
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+
+# Certificate
+certs/
+*.key
+*.pem
